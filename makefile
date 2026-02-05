@@ -50,4 +50,5 @@ setup:
 	$(COMPOSE) exec app composer install -o $(ARGS)
 	$(COMPOSE) exec app php artisan migrate $(ARGS)
 	$(COMPOSE) exec app php artisan key:generate $(ARGS)
+	$(COMPOSE) exec app php artisan storage:link $(ARGS)
 	$(COMPOSE) restart

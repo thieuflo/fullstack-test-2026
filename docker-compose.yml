@@ -44,6 +44,8 @@ services:
     tty: true
     ports:
       - ${APP_FRONTEND_PORT_HOST}:3000
+    environment:
+      - API_PROXY_TARGET=https://nginx:443
 
   ### NGINX Server #########################################
   nginx:
