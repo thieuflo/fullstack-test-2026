@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advertisement</title>
+  <style>
+    .ad-container {
+      max-width: 400px;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      overflow: hidden;
+      font-family: system-ui, sans-serif;
+    }
+    .ad-container a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    .ad-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: pointer;
+    }
+    .ad-container .ad-text {
+      padding: 12px 16px;
+      background: #fafafa;
+      color: #333;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <div class="ad-container" id="ad-root">
+    <a href="https://google.com" id="ad-image-link" aria-label="Advertisement" target="_blank" rel="noopener">
+      <img id="ad-image" src="http://localhost/storage/ads/a8kZIe3i6ZdKGeY3QB8CCH8toH7xYgnWWrPpxJ2u.png" alt="">
+      <span class="ad-text">click here to view details</span>
+    </a>
+  </div>
+  <script>
+    window.AD_CONFIG = {"id":2,"trackUrl":"http:\/\/localhost\/api\/ads\/2\/track","clickUrl":"https:\/\/google.com"};
+  </script>
+  <script src="scripts.js"></script>
+</body>
+</html>
